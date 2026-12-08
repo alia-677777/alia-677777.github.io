@@ -9,7 +9,7 @@
     --accent:     #7D275E;   /* headings, links, etc. */
 
     --heading-font: "Abril Fatface", serif;  /* REPLACE: your heading font, from Google Fonts */
-    --body-font:    "Dekko",       /* your body font, from Google Fonts */
+    --body-font:    "Dekko", cursive;      /* your body font, from Google Fonts */
 }
 
 /* 3. Below here, use the names: no hex codes, no font names. */
@@ -27,6 +27,11 @@ video {
     max-width: 100%;
     border-radius: 8px;
 }
+
+p {
+  font-size: 20px;
+}
+
 
 h1, h2, h3, h4 {
     color: var(--accent);
